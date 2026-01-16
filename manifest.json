@@ -1,0 +1,35 @@
+{
+  "name": "अनीमे सहायिका",
+  "short_name": "Anime Assistant",
+  "description": "एक अनीमे लड़की हिंदी वॉइस असिस्टेंट",
+  "lang": "hi",
+  "dir": "ltr",
+  "theme_color": "#ff6bcb",
+  "background_color": "#282a36",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["entertainment", "productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "बात करें",
+      "short_name": "बोलें",
+      "description": "अपनी सहायिका से बात करें",
+      "url": "/?talk",
+      "icons": [{ "src": "icons/microphone-icon.png", "sizes": "96x96" }]
+    }
+  ]
+}

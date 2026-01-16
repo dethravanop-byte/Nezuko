@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अनीमे सहायिका - Anime Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Anime Character Display -->
+        <div class="anime-character">
+            <div class="character-image" id="characterImage">
+                <div class="eye left-eye"></div>
+                <div class="eye right-eye"></div>
+                <div class="mouth"></div>
+            </div>
+            <div class="character-name">सकुरा</div>
+        </div>
+
+        <!-- Voice Assistant Interface -->
+        <div class="assistant-container">
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">तैयार</span>
+            </div>
+
+            <div class="response-box" id="responseBox">
+                <div class="response-text" id="responseText">
+                    नमस्ते! मैं सकुरा हूँ। आपकी क्या सहायता कर सकती हूँ?
+                </div>
+                <div class="hindi-text" id="hindiText">
+                    नमस्ते! मैं सकुरा हूँ। आपकी क्या सहायता कर सकती हूँ?
+                </div>
+            </div>
+
+            <!-- Voice Controls -->
+            <div class="controls">
+                <button class="control-btn" id="listenBtn">
+                    <i class="fas fa-microphone"></i>
+                    <span>बोलें</span>
+                </button>
+                
+                <button class="control-btn" id="speakBtn">
+                    <i class="fas fa-volume-up"></i>
+                    <span>बोलो</span>
+                </button>
+                
+                <button class="control-btn" id="helpBtn">
+                    <i class="fas fa-question-circle"></i>
+                    <span>मदद</span>
+                </button>
+                
+                <button class="control-btn" id="settingsBtn">
+                    <i class="fas fa-cog"></i>
+                    <span>सेटिंग</span>
+                </button>
+            </div>
+
+            <!-- Voice Input Display -->
+            <div class="voice-input-container">
+                <div class="voice-wave" id="voiceWave">
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                    <div class="wave-bar"></div>
+                </div>
+                <div class="voice-text" id="voiceText">
+                    माइक्रोफ़ोन के बटन को दबाकर बोलें...
+                </div>
+            </div>
+
+            <!-- Commands List -->
+            <div class="commands-container">
+                <h3><i class="fas fa-lightbulb"></i> उदाहरण कमांड:</h3>
+                <div class="commands-grid">
+                    <div class="command-chip">समय बताओ</div>
+                    <div class="command-chip">आज का मौसम</div>
+                    <div class="command-chip">कहानी सुनाओ</div>
+                    <div class="command-chip">गाना बजाओ</div>
+                    <div class="command-chip">मजाक सुनाओ</div>
+                    <div class="command-chip">नमस्ते बोलो</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Settings Modal -->
+        <div class="modal" id="settingsModal">
+            <div class="modal-content">
+                <h2><i class="fas fa-cog"></i> सेटिंग</h2>
+                
+                <div class="setting-item">
+                    <label for="voiceSelect">आवाज़ चुनें:</label>
+                    <select id="voiceSelect">
+                        <option value="female">महिला आवाज़</option>
+                        <option value="anime">अनीमे आवाज़</option>
+                    </select>
+                </div>
+                
+                <div class="setting-item">
+                    <label for="speedSelect">बोलने की गति:</label>
+                    <select id="speedSelect">
+                        <option value="0.8">धीमी</option>
+                        <option value="1" selected>सामान्य</option>
+                        <option value="1.2">तेज़</option>
+                    </select>
+                </div>
+                
+                <div class="setting-item">
+                    <label>
+                        <input type="checkbox" id="autoListen">
+                        स्वचालित सुनना
+                    </label>
+                </div>
+                
+                <div class="modal-buttons">
+                    <button id="saveSettings">सहेजें</button>
+                    <button id="closeSettings">बंद करें</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="notificationSound" src="https://assets.mixkit.co/sfx/preview/mixkit-correct-answer-tone-2870.mp3"></audio>
+    <audio id="startSound" src="https://assets.mixkit.co/sfx/preview/mixkit-magic-sparkles-3009.mp3"></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
